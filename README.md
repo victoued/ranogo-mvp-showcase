@@ -16,7 +16,7 @@ RANOGO aims to connect patients, care teams, laboratories, pharmacies, and insur
 
 Prenatal care is the starting point. Over time, RANOGO aims to support continuity of care at every age and help people access services such as social protection and education where relevant programs are available. **Benin and Burkina Faso** are the first planned pilot countries.
 
-Over time, reliable health information could support clinically evaluated AI tools that help care teams review patient records more quickly.
+RANOGO plans to evaluate a patient assistant and decision support for health workers and physicians. The assistant could help patients reach their care team for follow-up. Decision support could help clinicians review relevant records and trends. Clinicians remain responsible for care decisions.
 
 ## What to get right
 
@@ -28,12 +28,12 @@ The MVP focuses on maternal and child health. Its first demonstration scenario i
 
 ## Roadmap
 
-These milestones outline planned capabilities.
+These phases describe planned capabilities.
 
-1. **Maternal and child health MVP.** The first demonstrated workflow covers registration with consent and prenatal follow-up. The demonstration with synthetic data is targeted for December 2026 and a limited pilot for January 2027, subject to readiness and required approvals.
-2. **Longitudinal health record.** Give people a health history at every age, with relevant visits and results available across providers to authorized care teams.
-3. **Health coverage and social benefits.** Help patients verify and track health coverage and eligible families access and track public benefits. This includes tracking payments and reimbursements for insured care, as well as public benefit payments, under the applicable contracts or program rules.
-4. **Education and other essential services.** Extend access to selected education-related and other essential services as local needs and programs allow.
+1. **Maternal and child health.** Start with a connected demonstration on synthetic data. The initial workflow covers registration with consent, antenatal follow-up, and district supervision. Offline use and real-patient pilots require separate validation.
+2. **Continuity of care at every age.** Begin with postnatal follow-up and build toward a longitudinal record across providers. After the first postnatal delivery, enable patients or their authorized representatives to request follow-up from their care team and track the team's response.
+3. **Health coverage and public benefits.** Help people track eligibility, coverage, payments, and reimbursements where programs and partners support them. In parallel, clinicians would evaluate simulated alerts and summaries against manual review on cases approved for evaluation.
+4. **Expansion and supervised assistance.** Extend service delivery in Benin and Burkina Faso subject to local readiness and approvals. After the human follow-up pathway and clinical evaluation are verified, a limited trial could assess a patient assistant and decision support for health workers and physicians. Education and other citizen services remain options for future assessment.
 
 ## User journeys
 
